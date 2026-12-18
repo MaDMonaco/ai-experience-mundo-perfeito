@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <title>Final</title>
+</head>
+<body>
+    <div class="Hero">
+        <div class="HeroText">
+            <h1>Vamos embarcar!!</h1>
+            <h3>O futuro que você imaginou para a educação já está no alcance do seu olhar!! Veja como ficou sua realidade:</h3>
+            {% if resposta %}
+                <h3>{{resposta}}</h3>
+            {% endif %}
+        </div>
+        <div class="HeroImage">
+            <img src="" alt="">
+        </div>
+        <div class="HeroBtn">
+            <button> 
+                <a href="index.html"> Reiniciar </a>
+            </button>
+        </div>
+    </div>
+</body>
+</html>

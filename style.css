@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.Hero{
+    width: 100%;
+    height: 100vh;
+    background-image: url('../IMG/BACKGROUNG.png');
+    background-position: top left;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    text-align: center;
+    align-content: center;
+}
+
+.HeroText{
+    width: 50%;
+    margin: auto;
+    text-align: center;
+    display: block;
+}
+
+.HeroText input{
+    background-color: bisque;
+    border-width: 0;
+    color: rgb(48, 19, 6);
+}
+
+.HeroText input ::placeholder{
+    color: rgb(48, 19, 6);
+}
+
+.HeroText h1{
+    font-family: "Great Vibes", cursive;
+    font-weight: 500;
+    font-style: normal;
+    color: rgb(48, 19, 6) ;
+}
+
+.HeroText h3{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    color: rgb(48, 19, 6);
+}
+
+.HeroBtn{
+    width: 100%;
+    height: 20vh;
+    display: block;
+    position: fixed;
+    bottom: 0%;
+}
+
+.HeroBtn button{
+    padding: 1%;
+    background-color: brown;
+    border-width: 0;
+}
+
+.HeroBtn a{
+    color: bisque;
+    text-decoration: none;
+}
